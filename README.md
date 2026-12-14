@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/lakshay0708/LeetCODE/tree/master/0035-search-insert-position) |
 | [0169-majority-element](https://github.com/lakshay0708/LeetCODE/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/lakshay0708/LeetCODE/tree/master/0217-contains-duplicate) |
+| [0704-binary-search](https://github.com/lakshay0708/LeetCODE/tree/master/0704-binary-search) |
 | [1480-running-sum-of-1d-array](https://github.com/lakshay0708/LeetCODE/tree/master/1480-running-sum-of-1d-array) |
 ## Hash Table
 |  |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/lakshay0708/LeetCODE/tree/master/0035-search-insert-position) |
+| [0704-binary-search](https://github.com/lakshay0708/LeetCODE/tree/master/0704-binary-search) |
 ## Math
 |  |
 | ------- |
