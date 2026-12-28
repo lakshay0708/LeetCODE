@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/lakshay0708/LeetCODE/tree/master/0035-search-insert-position) |
 | [0169-majority-element](https://github.com/lakshay0708/LeetCODE/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/lakshay0708/LeetCODE/tree/master/0217-contains-duplicate) |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/lakshay0708/LeetCODE/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0704-binary-search](https://github.com/lakshay0708/LeetCODE/tree/master/0704-binary-search) |
 | [1480-running-sum-of-1d-array](https://github.com/lakshay0708/LeetCODE/tree/master/1480-running-sum-of-1d-array) |
 ## Hash Table
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/lakshay0708/LeetCODE/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/lakshay0708/LeetCODE/tree/master/0070-climbing-stairs) |
 | [0412-fizz-buzz](https://github.com/lakshay0708/LeetCODE/tree/master/0412-fizz-buzz) |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/lakshay0708/LeetCODE/tree/master/0453-minimum-moves-to-equal-array-elements) |
 ## Bit Manipulation
 |  |
 | ------- |
